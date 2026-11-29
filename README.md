@@ -127,19 +127,19 @@ Bot: Bye! Take care and have a good day.
 2. Navigate to the project directory:
 
    ```bash
-   cd BasicChatbot
+   cd CodeAlpha_BasicChatbot
    ```
 
 3. Run the program:
 
    ```bash
-   python chatbot.py
+   python Chatbot.py
    ```
 
    On some systems, use:
 
    ```bash
-   python3 chatbot.py
+   python3 Chatbot.py
    ```
 
 No additional packages are required.
