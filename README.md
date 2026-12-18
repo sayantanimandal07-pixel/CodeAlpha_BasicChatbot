@@ -2,6 +2,7 @@
 
 A simple interactive chatbot built using Python that responds to user messages through predefined rules. The project demonstrates fundamental programming concepts such as conditional statements, functions, loops, string manipulation, and user input/output.
 
+
 ## Overview
 
 This chatbot allows users to have a basic text-based conversation through the terminal. It recognizes common greetings, simple questions, expressions of gratitude, and a few emotions. It also provides different responses for certain messages to make the conversation less repetitive.
