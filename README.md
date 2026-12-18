@@ -136,7 +136,6 @@ Bot: Bye! Take care and have a good day.
    ```bash
    python Chatbot.py
    ```
-
    On some systems, use:
 
    ```bash
